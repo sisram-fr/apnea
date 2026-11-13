@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+*.prg
+*.iq
+*.debug.xml
+*-settings.json
+
+# Signing keys — never commit
+*.der
+*.pem
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+__pycache__/
+
+# Local key folder
+.keys/

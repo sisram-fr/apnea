@@ -1,0 +1,22 @@
+<strings>
+    <string id="AppName">Apnea</string>
+    <string id="StyleTitle">Quadrante</string>
+    <string id="StyleAbysse">Abisso</string>
+    <string id="StyleOrdi">Computer subacqueo</string>
+    <string id="StyleBathy">Batimetria</string>
+    <string id="StylePrestige">Prestige</string>
+    <string id="Selected">Attivo</string>
+
+    <string id="LBody">BODY</string>
+    <string id="LBodyBatt">BODY BATT.</string>
+    <string id="LBB">BB</string>
+    <string id="LRecH">RECUP. h</string>
+    <string id="LRec">RECUP.</string>
+    <string id="LRecShort">REC</string>
+    <string id="LSteps">PASSI</string>
+    <string id="LHr">FC</string>
+    <string id="LWind">VENTO</string>
+    <string id="LAltM">ALT m</string>
+    <string id="LDay">g</string>
+    <string id="LCompass">N,NE,E,SE,S,SO,O,NO</string>
+</strings>

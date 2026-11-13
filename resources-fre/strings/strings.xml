@@ -1,0 +1,22 @@
+<strings>
+    <string id="AppName">Apnea</string>
+    <string id="StyleTitle">Cadran</string>
+    <string id="StyleAbysse">Abysse</string>
+    <string id="StyleOrdi">Ordinateur de plongée</string>
+    <string id="StyleBathy">Bathymétrie</string>
+    <string id="StylePrestige">Prestige</string>
+    <string id="Selected">Actif</string>
+
+    <string id="LBody">BODY</string>
+    <string id="LBodyBatt">BODY BATT.</string>
+    <string id="LBB">BB</string>
+    <string id="LRecH">RÉCUP h</string>
+    <string id="LRec">RÉCUP</string>
+    <string id="LRecShort">RÉC</string>
+    <string id="LSteps">PAS</string>
+    <string id="LHr">FC</string>
+    <string id="LWind">VENT</string>
+    <string id="LAltM">ALT m</string>
+    <string id="LDay">j</string>
+    <string id="LCompass">N,NE,E,SE,S,SO,O,NO</string>
+</strings>

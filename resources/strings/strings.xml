@@ -1,0 +1,23 @@
+<strings>
+    <string id="AppName">Apnea</string>
+    <string id="StyleTitle">Watch face</string>
+    <string id="StyleAbysse">Abyss</string>
+    <string id="StyleOrdi">Dive computer</string>
+    <string id="StyleBathy">Bathymetry</string>
+    <string id="StylePrestige">Prestige</string>
+    <string id="Selected">Active</string>
+
+    <!-- libellés du cadran -->
+    <string id="LBody">BODY</string>
+    <string id="LBodyBatt">BODY BATT.</string>
+    <string id="LBB">BB</string>
+    <string id="LRecH">RECOV. h</string>
+    <string id="LRec">RECOV.</string>
+    <string id="LRecShort">REC</string>
+    <string id="LSteps">STEPS</string>
+    <string id="LHr">HR</string>
+    <string id="LWind">WIND</string>
+    <string id="LAltM">ALT m</string>
+    <string id="LDay">d</string>
+    <string id="LCompass">N,NE,E,SE,S,SW,W,NW</string>
+</strings>

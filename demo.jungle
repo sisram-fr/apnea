@@ -1,0 +1,3 @@
+# Build de démonstration (captures Store) : valeurs fixes, heure 10:09
+project.manifest = manifest.xml
+base.sourcePath = source;demo

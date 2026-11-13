@@ -1,0 +1,4 @@
+<properties>
+    <!-- 0 = Abysse, 1 = Ordinateur de plongée, 2 = Bathymétrie, 3 = Prestige -->
+    <property id="Style" type="number">0</property>
+</properties>
