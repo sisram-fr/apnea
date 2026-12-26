@@ -1,5 +1,7 @@
 # Apnea — Freediving & Spearfishing Watch Face
 
+[![CI](https://github.com/sisram-fr/apnea/actions/workflows/ci.yml/badge.svg)](https://github.com/sisram-fr/apnea/actions/workflows/ci.yml)
+
 <p align="center">
   <img src="store/icons/store_icon_500.png" width="128" alt="Apnea icon">
 </p>
@@ -124,5 +126,6 @@ Il affiche l'heure, la date, la Body Battery, le temps de récupération, l'auto
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE). Copyright 2026 sqidram.
+See also [NOTICE.md](NOTICE.md), [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) and the [changelog](CHANGELOG.md).
 
 Garmin, Connect IQ, Descent, fēnix, epix, Forerunner and the other watch names are trademarks of Garmin Ltd. or its subsidiaries. This project is independent and is not affiliated with or endorsed by Garmin.
