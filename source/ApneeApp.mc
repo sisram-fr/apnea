@@ -24,7 +24,7 @@ class ApneeApp extends Application.AppBase {
     }
 
     // Menu « Personnaliser » directement sur la montre.
-    function getSettingsView() {
+    function getSettingsView() as [WatchUi.Views] or [WatchUi.Views, WatchUi.InputDelegates] or Null {
         return StyleMenu.build();
     }
 }

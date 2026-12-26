@@ -1,5 +1,6 @@
 """Icônes Apnea : Store 500×500, on-device 128×128 (couleur + MIP 64 couleurs), launcher."""
-import math, os
+import math
+import os
 from PIL import Image, ImageDraw
 
 P = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -69,7 +70,12 @@ mip_pal = {"navy": (0, 0, 85), "cyan": (0, 255, 255), "orange": (255, 170, 0), "
            "tick": (170, 170, 170), "tick_dim": (0, 85, 170)}
 m = draw_icon(512, ticks=False, palette=mip_pal).resize((128, 128), Image.NEAREST)
 levels = [0, 85, 170, 255]
-q = lambda v: min(levels, key=lambda L: abs(L - v))
+
+
+def q(v):
+    return min(levels, key=lambda L: abs(L - v))
+
+
 px = m.load()
 for y in range(128):
     for x in range(128):

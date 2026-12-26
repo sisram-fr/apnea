@@ -60,13 +60,13 @@ module Bathymetrie {
         dc.drawLine(g.p(gx0), g.p(gBot), g.p(gx1), g.p(gBot));
         var n = hist.size();
         if (n >= 2) {
-            var pts = [];
+            var pts = [] as Array<Graphics.Point2D>;
             for (var i = 0; i < n; i++) {
                 var x = gx0 + (gx1 - gx0) * i / (n - 1.0);
                 var y = gTop + (100 - (hist[i] as Number)) * (gBot - gTop) / 100.0;
                 pts.add([g.p(x), g.p(y)]);
             }
-            var fillPts = [];
+            var fillPts = [] as Array<Graphics.Point2D>;
             for (var i = 0; i < pts.size(); i++) {
                 fillPts.add(pts[i]);
             }

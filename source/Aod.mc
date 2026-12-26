@@ -30,7 +30,7 @@ module Aod {
         U.txt(dc, g.cx + shift, g.p(310) + shift, g.tf(18), dim, Lbl.bb + " " + d.n(d.bb), U.CENTER);
     }
 
-    function outline(dc as Graphics.Dc, pts as Array, color as Number) as Void {
+    function outline(dc as Graphics.Dc, pts as Array<Graphics.Point2D>, color as Number) as Void {
         dc.setColor(color, Graphics.COLOR_TRANSPARENT);
         dc.setPenWidth(2);
         for (var i = 0; i < pts.size(); i++) {

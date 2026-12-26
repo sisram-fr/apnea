@@ -52,7 +52,7 @@ module Lbl {
     }
 
     // « ven. » → « VEN », « Nov » → « NOV »
-    function clean(v) as String {
+    function clean(v as Object) as String {
         var str = v.toString().toUpper();
         var i = str.find(".");
         while (i != null) {

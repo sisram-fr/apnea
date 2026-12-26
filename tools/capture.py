@@ -1,5 +1,10 @@
 """Captures Store : build démo par style, simulateur par langue, recadrage de l'écran seul."""
-import os, re, subprocess, time, glob, sys
+import os
+import re
+import subprocess
+import time
+import glob
+import sys
 from PIL import Image, ImageDraw
 import numpy as np
 
@@ -91,7 +96,7 @@ def main():
     os.makedirs(RAW, exist_ok=True)
     if os.environ.get('NOBUILD') != '1':
         build_all()
-    for lang, idx in LANGS.items():
+    for lang in LANGS:
         # le simulateur est démarré à part, avec la bonne langue
         for dev in DEVS:
             box = None

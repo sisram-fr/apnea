@@ -172,7 +172,7 @@ class Snapshot {
     }
 
     // ---- utilitaires ----
-    static function comp(t as Complications.Type) {
+    static function comp(t as Complications.Type) as Object? {
         try {
             return Complications.getComplication(new Complications.Id(t)).value;
         } catch (e) {
@@ -180,7 +180,7 @@ class Snapshot {
         }
     }
 
-    static function num(v) as Number? {
+    static function num(v as Object?) as Number? {
         if (v == null) {
             return null;
         }

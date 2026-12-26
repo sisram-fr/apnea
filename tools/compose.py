@@ -1,5 +1,6 @@
 """Visuels Store : captures 500×500 encadrées + bannière 1440×720 par langue."""
-import os, glob
+import os
+import glob
 from PIL import Image, ImageDraw, ImageFont
 
 P = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "store")

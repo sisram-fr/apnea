@@ -14,9 +14,9 @@ class Geo {
     var s as Float;
     var amoled as Boolean = false;
 
-    private var _tf as Array;
+    private var _tf as Array<Graphics.FontType>;
     private var _th as Array<Number>;
-    private var _nf as Array;
+    private var _nf as Array<Graphics.FontType>;
     private var _nh as Array<Number>;
 
     function initialize(dc as Graphics.Dc) {
@@ -29,8 +29,8 @@ class Geo {
         if (ds has :requiresBurnInProtection) {
             amoled = ds.requiresBurnInProtection;
         }
-        _tf = [Graphics.FONT_XTINY, Graphics.FONT_TINY, Graphics.FONT_SMALL, Graphics.FONT_MEDIUM, Graphics.FONT_LARGE];
-        _nf = [Graphics.FONT_NUMBER_MILD, Graphics.FONT_NUMBER_MEDIUM, Graphics.FONT_NUMBER_HOT, Graphics.FONT_NUMBER_THAI_HOT];
+        _tf = [Graphics.FONT_XTINY, Graphics.FONT_TINY, Graphics.FONT_SMALL, Graphics.FONT_MEDIUM, Graphics.FONT_LARGE] as Array<Graphics.FontType>;
+        _nf = [Graphics.FONT_NUMBER_MILD, Graphics.FONT_NUMBER_MEDIUM, Graphics.FONT_NUMBER_HOT, Graphics.FONT_NUMBER_THAI_HOT] as Array<Graphics.FontType>;
         _th = [] as Array<Number>;
         _nh = [] as Array<Number>;
         for (var i = 0; i < _tf.size(); i++) {
@@ -47,7 +47,7 @@ class Geo {
     }
 
     // police texte la plus grande dont la hauteur tient dans une taille « CSS » donnée
-    function tf(css as Numeric) {
+    function tf(css as Numeric) as Graphics.FontType {
         var t = css * 1.35 * s;
         var best = _tf[0];
         for (var i = 0; i < _tf.size(); i++) {
@@ -59,7 +59,7 @@ class Geo {
     }
 
     // police chiffres (uniquement 0-9 et « : »), repli sur police texte
-    function nf(css as Numeric) {
+    function nf(css as Numeric) as Graphics.FontType {
         var t = css * 1.1 * s;
         if (_nh[0] > t) {
             return tf(css);
@@ -92,7 +92,7 @@ module U {
     const CENTER = 1;
     const RIGHT = 2;
 
-    function txt(dc as Graphics.Dc, x as Number, y as Number, font, color as Number, str as String, just as Number) as Void {
+    function txt(dc as Graphics.Dc, x as Number, y as Number, font as Graphics.FontType, color as Number, str as String, just as Number) as Void {
         dc.setColor(color, Graphics.COLOR_TRANSPARENT);
         var j = Graphics.TEXT_JUSTIFY_CENTER;
         if (just == LEFT) {
@@ -116,7 +116,7 @@ module U {
     }
 
     // arc Garmin : angles en degrés, 0 = 3 h, sens trigonométrique
-    function arc(dc as Graphics.Dc, cx as Number, cy as Number, r as Number, pen as Number, color as Number, dir, a0 as Numeric, a1 as Numeric) as Void {
+    function arc(dc as Graphics.Dc, cx as Number, cy as Number, r as Number, pen as Number, color as Number, dir as Graphics.ArcDirection, a0 as Numeric, a1 as Numeric) as Void {
         var d = (a1 - a0).abs();
         if (d < 1) {
             return;
@@ -133,11 +133,11 @@ module U {
     }
 
     // polygone défini en unités 454 autour du centre, tourné de deg (horaire)
-    function rot(g as Geo, pts as Array, deg as Numeric, ox as Numeric, oy as Numeric) as Array {
+    function rot(g as Geo, pts as Array, deg as Numeric, ox as Numeric, oy as Numeric) as Array<Graphics.Point2D> {
         var a = Math.toRadians(deg);
         var co = Math.cos(a);
         var si = Math.sin(a);
-        var out = [];
+        var out = [] as Array<Graphics.Point2D>;
         for (var i = 0; i < pts.size(); i++) {
             var pt = pts[i] as Array;
             var px = (pt[0] as Numeric) * g.s;
@@ -147,8 +147,8 @@ module U {
         return out;
     }
 
-    function poly(g as Geo, pts as Array) as Array {
-        var out = [];
+    function poly(g as Geo, pts as Array) as Array<Graphics.Point2D> {
+        var out = [] as Array<Graphics.Point2D>;
         for (var i = 0; i < pts.size(); i++) {
             var pt = pts[i] as Array;
             out.add([g.p(pt[0] as Numeric), g.p(pt[1] as Numeric)]);
@@ -237,11 +237,11 @@ module U {
             var k = it[0] as Number;
             var wd = 0;
             if (k == K_TEXT) {
-                wd = dc.getTextWidthInPixels(it[1] as String, it[2]);
+                wd = dc.getTextWidthInPixels(it[1] as String, it[2] as Graphics.FontType);
             } else if (k == K_GAP) {
                 wd = it[1] as Number;
             } else {
-                wd = iconW(k, iconSize(dc, it[2]));
+                wd = iconW(k, iconSize(dc, it[2] as Graphics.FontType));
             }
             widths.add(wd);
             total += wd;
@@ -257,9 +257,9 @@ module U {
             var k = it[0] as Number;
             var col = it.size() > 3 ? it[3] as Number : Graphics.COLOR_WHITE;
             if (k == K_TEXT) {
-                txt(dc, cur, y, it[2], col, it[1] as String, LEFT);
+                txt(dc, cur, y, it[2] as Graphics.FontType, col, it[1] as String, LEFT);
             } else if (k != K_GAP) {
-                var sz = iconSize(dc, it[2]);
+                var sz = iconSize(dc, it[2] as Graphics.FontType);
                 if (k == K_HEART) {
                     heart(dc, cur, y, sz, col);
                 } else if (k == K_MOUNT) {
@@ -276,7 +276,7 @@ module U {
         }
     }
 
-    function iconSize(dc as Graphics.Dc, font) as Number {
+    function iconSize(dc as Graphics.Dc, font as Graphics.FontType) as Number {
         return (dc.getFontHeight(font) * 0.55).toNumber();
     }
 }
