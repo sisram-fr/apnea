@@ -119,3 +119,10 @@ Il affiche l'heure, la date, la Body Battery, le temps de récupération, l'auto
 - **Choisir le style :** appui long sur le cadran › Personnaliser › Cadran, ou dans les paramètres de l'app dans Garmin Connect.
 - **Préparation à l'entraînement :** non accessible aux cadrans tiers dans l'API Connect IQ, elle est remplacée par le temps de récupération.
 - **Publication sur le Store :** voir [`store/PUBLIER.md`](store/PUBLIER.md) et les fiches [`listing_fr.md`](store/listing_fr.md) / [`listing_en.md`](store/listing_en.md) / [`listing_it.md`](store/listing_it.md).
+
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE). Copyright 2026 sqidram.
+
+Garmin, Connect IQ, Descent, fēnix, epix, Forerunner and the other watch names are trademarks of Garmin Ltd. or its subsidiaries. This project is independent and is not affiliated with or endorsed by Garmin.
