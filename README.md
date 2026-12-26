@@ -126,6 +126,7 @@ Il affiche l'heure, la date, la Body Battery, le temps de récupération, l'auto
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE). Copyright 2026 sqidram.
+The name Apnea and its logo are not covered by this license (see NOTICE.md).
 See also [NOTICE.md](NOTICE.md), [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) and the [changelog](CHANGELOG.md).
 
 Garmin, Connect IQ, Descent, fēnix, epix, Forerunner and the other watch names are trademarks of Garmin Ltd. or its subsidiaries. This project is independent and is not affiliated with or endorsed by Garmin.
